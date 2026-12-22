@@ -1,0 +1,1414 @@
+{
+ "meta": {
+  "fps": 10,
+  "resolution": [
+   480,
+   360
+  ],
+  "fov_y_deg": 55,
+  "near_plane": 0.5,
+  "cube_scale": 2
+ },
+ "frames": [
+  {
+   "frame": 0,
+   "time_s": 0.0,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     0.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     9.38,
+     12.159,
+     -25.772
+    ]
+   },
+   "camera": {
+    "position": [
+     14.0,
+     11.0,
+     0.0
+    ],
+    "view_direction_deg": [
+     -90.0,
+     -23.199,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 1,
+   "time_s": 0.1,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     9.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     10.421,
+     12.194,
+     -25.351
+    ]
+   },
+   "camera": {
+    "position": [
+     13.936,
+     11.141,
+     2.207
+    ],
+    "view_direction_deg": [
+     -99.0,
+     -23.52,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 2,
+   "time_s": 0.2,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     18.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     11.424,
+     12.201,
+     -24.912
+    ]
+   },
+   "camera": {
+    "position": [
+     13.521,
+     11.278,
+     4.393
+    ],
+    "view_direction_deg": [
+     -108.0,
+     -23.827,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 3,
+   "time_s": 0.3,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     27.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     12.366,
+     12.178,
+     -24.47
+    ]
+   },
+   "camera": {
+    "position": [
+     12.757,
+     11.409,
+     6.5
+    ],
+    "view_direction_deg": [
+     -117.0,
+     -24.113,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 4,
+   "time_s": 0.4,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     36.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     13.226,
+     12.126,
+     -24.042
+    ]
+   },
+   "camera": {
+    "position": [
+     11.659,
+     11.529,
+     8.471
+    ],
+    "view_direction_deg": [
+     -126.0,
+     -24.373,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 5,
+   "time_s": 0.5,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     45.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     13.989,
+     12.047,
+     -23.647
+    ]
+   },
+   "camera": {
+    "position": [
+     10.249,
+     11.636,
+     10.249
+    ],
+    "view_direction_deg": [
+     -135.0,
+     -24.6,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 6,
+   "time_s": 0.6,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     54.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     14.639,
+     11.942,
+     -23.304
+    ]
+   },
+   "camera": {
+    "position": [
+     8.562,
+     11.728,
+     11.784
+    ],
+    "view_direction_deg": [
+     -144.0,
+     -24.792,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 7,
+   "time_s": 0.7,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     63.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     15.166,
+     11.813,
+     -23.031
+    ]
+   },
+   "camera": {
+    "position": [
+     6.639,
+     11.802,
+     13.03
+    ],
+    "view_direction_deg": [
+     -153.0,
+     -24.944,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 8,
+   "time_s": 0.8,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     72.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     15.562,
+     11.664,
+     -22.842
+    ]
+   },
+   "camera": {
+    "position": [
+     4.532,
+     11.856,
+     13.948
+    ],
+    "view_direction_deg": [
+     -162.0,
+     -25.055,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 9,
+   "time_s": 0.9,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     81.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     15.82,
+     11.499,
+     -22.749
+    ]
+   },
+   "camera": {
+    "position": [
+     2.298,
+     11.889,
+     14.511
+    ],
+    "view_direction_deg": [
+     -171.0,
+     -25.122,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 10,
+   "time_s": 1.0,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     90.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     15.935,
+     11.32,
+     -22.758
+    ]
+   },
+   "camera": {
+    "position": [
+     0.0,
+     11.9,
+     14.7
+    ],
+    "view_direction_deg": [
+     -180.0,
+     -25.145,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 11,
+   "time_s": 1.1,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     99.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     15.905,
+     11.133,
+     -22.871
+    ]
+   },
+   "camera": {
+    "position": [
+     -2.298,
+     11.889,
+     14.511
+    ],
+    "view_direction_deg": [
+     171.0,
+     -25.122,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 12,
+   "time_s": 1.2,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     108.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     15.727,
+     10.942,
+     -23.085
+    ]
+   },
+   "camera": {
+    "position": [
+     -4.532,
+     11.856,
+     13.948
+    ],
+    "view_direction_deg": [
+     162.0,
+     -25.055,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 13,
+   "time_s": 1.3,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     117.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     15.403,
+     10.752,
+     -23.391
+    ]
+   },
+   "camera": {
+    "position": [
+     -6.639,
+     11.802,
+     13.03
+    ],
+    "view_direction_deg": [
+     153.0,
+     -24.944,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 14,
+   "time_s": 1.4,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     126.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     14.935,
+     10.568,
+     -23.776
+    ]
+   },
+   "camera": {
+    "position": [
+     -8.562,
+     11.728,
+     11.784
+    ],
+    "view_direction_deg": [
+     144.0,
+     -24.792,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 15,
+   "time_s": 1.5,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     135.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     14.328,
+     10.393,
+     -24.222
+    ]
+   },
+   "camera": {
+    "position": [
+     -10.249,
+     11.636,
+     10.249
+    ],
+    "view_direction_deg": [
+     135.0,
+     -24.6,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 16,
+   "time_s": 1.6,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     144.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     13.593,
+     10.233,
+     -24.709
+    ]
+   },
+   "camera": {
+    "position": [
+     -11.659,
+     11.529,
+     8.471
+    ],
+    "view_direction_deg": [
+     126.0,
+     -24.373,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 17,
+   "time_s": 1.7,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     153.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     12.742,
+     10.092,
+     -25.215
+    ]
+   },
+   "camera": {
+    "position": [
+     -12.757,
+     11.409,
+     6.5
+    ],
+    "view_direction_deg": [
+     117.0,
+     -24.113,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 18,
+   "time_s": 1.8,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     162.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     11.794,
+     9.973,
+     -25.719
+    ]
+   },
+   "camera": {
+    "position": [
+     -13.521,
+     11.278,
+     4.393
+    ],
+    "view_direction_deg": [
+     108.0,
+     -23.827,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 19,
+   "time_s": 1.9,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     171.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     10.77,
+     9.879,
+     -26.2
+    ]
+   },
+   "camera": {
+    "position": [
+     -13.936,
+     11.141,
+     2.207
+    ],
+    "view_direction_deg": [
+     99.0,
+     -23.52,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 20,
+   "time_s": 2.0,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     180.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     9.696,
+     9.812,
+     -26.64
+    ]
+   },
+   "camera": {
+    "position": [
+     -14.0,
+     11.0,
+     0.0
+    ],
+    "view_direction_deg": [
+     90.0,
+     -23.199,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 21,
+   "time_s": 2.1,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     189.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     8.601,
+     9.775,
+     -27.027
+    ]
+   },
+   "camera": {
+    "position": [
+     -13.719,
+     10.859,
+     -2.173
+    ],
+    "view_direction_deg": [
+     81.0,
+     -22.871,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 22,
+   "time_s": 2.2,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     198.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     7.516,
+     9.768,
+     -27.351
+    ]
+   },
+   "camera": {
+    "position": [
+     -13.109,
+     10.722,
+     -4.259
+    ],
+    "view_direction_deg": [
+     72.0,
+     -22.544,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 23,
+   "time_s": 2.3,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     207.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     6.471,
+     9.792,
+     -27.609
+    ]
+   },
+   "camera": {
+    "position": [
+     -12.191,
+     10.591,
+     -6.212
+    ],
+    "view_direction_deg": [
+     63.0,
+     -22.228,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 24,
+   "time_s": 2.4,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     216.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     5.496,
+     9.845,
+     -27.8
+    ]
+   },
+   "camera": {
+    "position": [
+     -10.993,
+     10.471,
+     -7.987
+    ],
+    "view_direction_deg": [
+     54.0,
+     -21.931,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 25,
+   "time_s": 2.5,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     225.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     4.621,
+     9.927,
+     -27.93
+    ]
+   },
+   "camera": {
+    "position": [
+     -9.549,
+     10.364,
+     -9.549
+    ],
+    "view_direction_deg": [
+     45.0,
+     -21.661,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 26,
+   "time_s": 2.6,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     234.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     3.869,
+     10.035,
+     -28.006
+    ]
+   },
+   "camera": {
+    "position": [
+     -7.896,
+     10.272,
+     -10.868
+    ],
+    "view_direction_deg": [
+     36.0,
+     -21.427,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 27,
+   "time_s": 2.7,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     243.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     3.261,
+     10.167,
+     -28.036
+    ]
+   },
+   "camera": {
+    "position": [
+     -6.073,
+     10.198,
+     -11.918
+    ],
+    "view_direction_deg": [
+     27.0,
+     -21.236,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 28,
+   "time_s": 2.8,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     252.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     2.814,
+     10.319,
+     -28.028
+    ]
+   },
+   "camera": {
+    "position": [
+     -4.121,
+     10.144,
+     -12.682
+    ],
+    "view_direction_deg": [
+     18.0,
+     -21.095,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 29,
+   "time_s": 2.9,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     261.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     2.54,
+     10.488,
+     -27.992
+    ]
+   },
+   "camera": {
+    "position": [
+     -2.082,
+     10.111,
+     -13.145
+    ],
+    "view_direction_deg": [
+     9.0,
+     -21.009,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 30,
+   "time_s": 3.0,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     270.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     2.444,
+     10.669,
+     -27.932
+    ]
+   },
+   "camera": {
+    "position": [
+     -0.0,
+     10.1,
+     -13.3
+    ],
+    "view_direction_deg": [
+     0.0,
+     -20.98,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 31,
+   "time_s": 3.1,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     279.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     2.527,
+     10.857,
+     -27.852
+    ]
+   },
+   "camera": {
+    "position": [
+     2.082,
+     10.111,
+     -13.145
+    ],
+    "view_direction_deg": [
+     -9.0,
+     -21.009,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 32,
+   "time_s": 3.2,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     288.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     2.787,
+     11.048,
+     -27.752
+    ]
+   },
+   "camera": {
+    "position": [
+     4.121,
+     10.144,
+     -12.682
+    ],
+    "view_direction_deg": [
+     -18.0,
+     -21.095,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 33,
+   "time_s": 3.3,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     297.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     3.214,
+     11.237,
+     -27.63
+    ]
+   },
+   "camera": {
+    "position": [
+     6.073,
+     10.198,
+     -11.918
+    ],
+    "view_direction_deg": [
+     -27.0,
+     -21.236,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 34,
+   "time_s": 3.4,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     306.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     3.796,
+     11.42,
+     -27.48
+    ]
+   },
+   "camera": {
+    "position": [
+     7.896,
+     10.272,
+     -10.868
+    ],
+    "view_direction_deg": [
+     -36.0,
+     -21.427,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 35,
+   "time_s": 3.5,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     315.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     4.516,
+     11.592,
+     -27.299
+    ]
+   },
+   "camera": {
+    "position": [
+     9.549,
+     10.364,
+     -9.549
+    ],
+    "view_direction_deg": [
+     -45.0,
+     -21.661,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 36,
+   "time_s": 3.6,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     324.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     5.354,
+     11.749,
+     -27.08
+    ]
+   },
+   "camera": {
+    "position": [
+     10.993,
+     10.471,
+     -7.987
+    ],
+    "view_direction_deg": [
+     -54.0,
+     -21.931,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 37,
+   "time_s": 3.7,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     333.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     6.285,
+     11.887,
+     -26.818
+    ]
+   },
+   "camera": {
+    "position": [
+     12.191,
+     10.591,
+     -6.212
+    ],
+    "view_direction_deg": [
+     -63.0,
+     -22.228,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 38,
+   "time_s": 3.8,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     342.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     7.285,
+     12.003,
+     -26.511
+    ]
+   },
+   "camera": {
+    "position": [
+     13.109,
+     10.722,
+     -4.259
+    ],
+    "view_direction_deg": [
+     -72.0,
+     -22.544,
+     0
+    ]
+   }
+  },
+  {
+   "frame": 39,
+   "time_s": 3.9,
+   "cube": {
+    "center": [
+     0,
+     2,
+     0
+    ],
+    "orientation_deg": [
+     351.0,
+     0,
+     0
+    ]
+   },
+   "light": {
+    "position": [
+     8.326,
+     12.094,
+     -26.161
+    ]
+   },
+   "camera": {
+    "position": [
+     13.719,
+     10.859,
+     -2.173
+    ],
+    "view_direction_deg": [
+     -81.0,
+     -22.871,
+     0
+    ]
+   }
+  }
+ ]
+}
